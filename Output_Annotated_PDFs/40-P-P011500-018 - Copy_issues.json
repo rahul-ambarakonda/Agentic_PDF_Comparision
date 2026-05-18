@@ -1,0 +1,47 @@
+{
+  "stem": "40-P-P011500-018 - Copy",
+  "input_pdf": "C:\\Users\\mural\\Downloads\\PDF_Comparator\\Input_PDFs\\40-P-P011500-018 - Copy.pdf",
+  "creo_pdf": "C:\\Users\\mural\\Downloads\\PDF_Comparator\\Creo_PDFs\\40-P-P011500-018 - Copy.pdf",
+  "annotated_pdf": "C:\\Users\\mural\\Downloads\\PDF_Comparator\\Output_Annotated_PDFs\\40-P-P011500-018 - Copy_annotated_creo.pdf",
+  "issues_json": "C:\\Users\\mural\\Downloads\\PDF_Comparator\\Output_Annotated_PDFs\\40-P-P011500-018 - Copy_issues.json",
+  "issue_count": 1,
+  "mode": "cloud_vlm_qa_only",
+  "issues": [
+    {
+      "category": "other",
+      "source": "vlm",
+      "summary": "[page 0] Cloud VLM call failed",
+      "detail": "Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400",
+      "bbox": {
+        "page": 0,
+        "x0": 12.0,
+        "y0": 12.0,
+        "x1": 400.0,
+        "y1": 40.0
+      },
+      "reference_text": "",
+      "confidence": 0.5,
+      "zone_path": "",
+      "raw": null
+    }
+  ],
+  "geojson_style": [
+    {
+      "id": 1,
+      "category": "other",
+      "source": "vlm",
+      "summary": "[page 0] Cloud VLM call failed",
+      "detail": "Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400",
+      "page": 0,
+      "bbox_pts": {
+        "x0": 12.0,
+        "y0": 12.0,
+        "x1": 400.0,
+        "y1": 40.0
+      },
+      "reference_text": "",
+      "confidence": 0.5,
+      "zone_path": ""
+    }
+  ]
+}
